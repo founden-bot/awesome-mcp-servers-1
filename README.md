@@ -2388,6 +2388,7 @@ MCP servers for e-commerce platforms and online store management.
 
 Provides access to environmental data and nature-related tools, services and information.
 
+- [founden-bot/us-water-damage-freeze-data](https://github.com/founden-bot/us-water-damage-freeze-data) 📇 ☁️ - Keyless read-only US winter pipe-freeze risk, live NWS freeze/flood alerts, FEMA NFIP flood claims, Census housing age, and 2026 BEA-adjusted water damage cost benchmarks across 2,808 US cities (15 tools, CC BY 4.0). Remote Streamable HTTP at `https://waterdamagerepair.now/api/mcp`, no API key.
 - [datakoot/weather-intel-mcp](https://github.com/datakoot/weather-intel-mcp) [![datakoot/weather-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/weather-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/weather-intel-mcp) 📇 ☁️ - Keyless US weather and geo: NWS forecasts, current conditions and alerts, USGS earthquakes and elevation, plus Census geocoding. Remote at `weather.datakoot.com/mcp`, no API key.
 - [ambeelabs/ambee-mcp](https://github.com/ambeelabs/ambee-mcp) [![ambee-mcp MCP server](https://glama.ai/mcp/servers/ambeelabs/ambee-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ambeelabs/ambee-mcp) 🎖️ 📇 ☁️ 🍎 🪟 🐧 - Live air quality, pollen and weather data from Ambee.
 - [aliafsahnoudeh/wildfire-mcp-server](https://github.com/aliafsahnoudeh/wildfire-mcp-server) 🐍 ☁️ 🍎 🪟 🐧 - Detect, monitor and analyze potential wildfires globally using NASA FIRMS, OpenWeatherMap and Google Earth Engine data.
